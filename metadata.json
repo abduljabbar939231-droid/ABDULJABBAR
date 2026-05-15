@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SolveDial",
+  "description": "Premium Problem-Solving Knowledge Platform \u0026 Digital Products Ecosystem. Actionable solutions for home repairs, tech troubleshooting, finance, and consumer advocacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

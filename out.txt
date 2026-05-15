@@ -1,0 +1,4 @@
+node_modules/gaxios/build/cjs/src/gaxios.js:     * const myFetch: typeof fetch = (...args) => gaxios.fetch(...args);
+node_modules/gaxios/build/cjs/src/gaxios.d.ts:     * const myFetch: typeof fetch = (...args) => gaxios.fetch(...args);
+node_modules/gaxios/build/esm/src/gaxios.js:     * const myFetch: typeof fetch = (...args) => gaxios.fetch(...args);
+node_modules/gaxios/build/esm/src/gaxios.d.ts:     * const myFetch: typeof fetch = (...args) => gaxios.fetch(...args);
